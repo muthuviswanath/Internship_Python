@@ -1,0 +1,9 @@
+If the value of the variables varies from object to
+object.
+The number of copies of instance variables are
+directly proportional to the number of objects.
+
+Where to declare:
+1. Inside the constructor using the self keyword
+2. Inside the instance methods using self keyword
+3. Outside the class using object reference

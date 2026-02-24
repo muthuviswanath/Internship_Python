@@ -1,0 +1,14 @@
+If the value of the variable is not going to be
+varied from object to object, it is called as static
+variable
+For the entire class the number of copies of
+static variable is always 1 irrespective of the
+number of objects
+The static variables can be accessed using class
+name or reference
+
+Where to declare:
+Within the class but outside the methods
+Inside the constructor/instance methods using class name
+Inside the class method using class name or cls variable
+Inside the static method using class name
