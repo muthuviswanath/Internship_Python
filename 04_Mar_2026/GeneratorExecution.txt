@@ -1,0 +1,5 @@
+1. Function starts its execution
+2. Stops at yield
+3. Return the value
+4. Store the state
+5. Resume from the same point
