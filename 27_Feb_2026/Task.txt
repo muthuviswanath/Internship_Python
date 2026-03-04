@@ -1,0 +1,8 @@
+Use recursion to solve the following:
+
+Check whether the given number is a palindrome number or not
+Given a list of positive integers, calculate its sum
+Given a nested list of positive integers find the max element in the list
+Find GCD using recursion
+Given a string generate all possible subset of it
+convert a decimal number oto binary using recursion

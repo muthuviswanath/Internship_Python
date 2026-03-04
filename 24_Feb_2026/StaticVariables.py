@@ -10,13 +10,17 @@ class Student:
         Student.college = "ABCD"
 
     @classmethod
-    def meth(cls):
-        cls.marks = 456
+    def meth(bts):
+        bts.marks = 456
         Student.bloodgroup = "B +ve"
 
     @staticmethod
     def meth2():
         Student.city = "Bengaluru"
+
+    @staticmethod
+    def displayData():
+        print(Student.marks)
 
 print(Student.age)
 s = Student()
@@ -26,5 +30,11 @@ print(Student.college)
 Student.meth()
 Student.meth2()
 print(Student.marks)
+Student.marks = 100
+print(Student.marks)
+Student.displayData()
 print(Student.bloodgroup)
 print(Student.city)
+
+stu = Student()
+print(stu.marks)

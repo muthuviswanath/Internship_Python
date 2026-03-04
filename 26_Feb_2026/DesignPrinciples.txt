@@ -1,0 +1,16 @@
+S   - Single Responsibility
+        A class can have only one responsibility
+O   - Open Close
+        A class should be open for scalability
+        closed for any modification
+L   - Liskov's Substitution
+        A subclass should be capable of replacing
+        it superclass
+I    - Interface Segregation
+        An interface can be used for one specific
+        task alone
+D   -  Dependency Inversion
+        High level modules must not be dependent
+        on low level modules.
+
+        CreditCard - CardFactory
